@@ -101,7 +101,7 @@ Phase 4 (36mo+)    → Google / Microsoft Cairo  or  European French Masters �
 
 <div align="center">
 
-*"The mathematician's patterns, like the painter's or the poet's, must be beautiful."* — G.H. Hardy
+*"The mathematician's patterns, like the painter's or the poet's, must be beautiful."*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ahmedmohsen-eng&color=58A6FF&style=flat-square&label=Profile+Views)
 
