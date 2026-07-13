@@ -40,13 +40,16 @@ class Ahmed {
 
 <div align="center">
 
-![C++](https://img.shields.io/badge/C++-Advanced-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Intermediate-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-Backend-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![C++](https://img.shields.io/badge/C++-Intermediate-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Beginner-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+<!-- ![Django](https://img.shields.io/badge/Django-Backend-092E20?style=for-the-badge&logo=django&logoColor=white) -->
+<!-- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) -->
+<!-- ![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white) -->
+
 ![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Ubuntu_WSL-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+<!-- ![Linux](https://img.shields.io/badge/Linux-Ubuntu_WSL-FCC624?style=for-the-badge&logo=linux&logoColor=black) -->
 
 </div>
 
@@ -55,8 +58,6 @@ class Ahmed {
 ### 📊 GitHub Stats
 
 <div align="center">
-
-
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=ahmedmohsen-eng&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
 
@@ -76,6 +77,7 @@ class Ahmed {
 
 ---
 
+<!--
 ### 🗺️ Roadmap
 
 ```
@@ -84,6 +86,7 @@ Phase 2 (6–18mo)   → CF 1600 | Deep DP / Graphs / Number Theory
 Phase 3 (18–36mo)  → CF 1900 | ICPC seriously | Stats & Linear Algebra
 Phase 4 (36mo+)    → Google / Microsoft Cairo  or  European French Masters 🇪🇺
 ```
+-->
 
 ---
 
@@ -92,7 +95,7 @@ Phase 4 (36mo+)    → Google / Microsoft Cairo  or  European French Masters �
 | Project | Stack | Status |
 |---------|-------|--------|
 | [codeforces-solutions](https://github.com/ahmedmohsen-eng/codeforces-solutions) | C++ | 🟢 Active |
-| C++ Library System | C++, OOP, File I/O | 🔧 In Progress |
+<!-- | C++ Library System | C++, OOP, File I/O | 🔧 In Progress | -->
 
 ---
 
