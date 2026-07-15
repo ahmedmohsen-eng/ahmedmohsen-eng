@@ -90,14 +90,16 @@ Phase 4 (36mo+)    → Google / Microsoft Cairo  or  European French Masters �
 
 ---
 
+<!--
 ### 📌 Projects
 
 | Project | Stack | Status |
 |---------|-------|--------|
 | [codeforces-solutions](https://github.com/ahmedmohsen-eng/codeforces-solutions) | C++ | 🟢 Active |
-<!-- | C++ Library System | C++, OOP, File I/O | 🔧 In Progress | -->
+| C++ Library System | C++, OOP, File I/O | 🔧 In Progress |
 
----
+--- 
+-->
 
 <div align="center">
 
