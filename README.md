@@ -63,9 +63,12 @@ class Ahmed {
 [![GitHub Streak](https://streak-stats.demolab.com?user=ahmedmohsen-eng&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
 
 </div>
--->
 
 ---
+
+-->
+
+
 
 <!--
 ### ⚔️ Codeforces — Live Stats
@@ -77,9 +80,12 @@ class Ahmed {
 </div>
 
 > Rating, rank, and problems solved update automatically whenever I compete. No manual changes needed.
--->
 
 ---
+
+-->
+
+
 
 <!--
 ### 🗺️ Roadmap
@@ -90,9 +96,11 @@ Phase 2 (6–18mo)   → CF 1600 | Deep DP / Graphs / Number Theory
 Phase 3 (18–36mo)  → CF 1900 | ICPC seriously | Stats & Linear Algebra
 Phase 4 (36mo+)    → Google / Microsoft Cairo  or  European French Masters 🇪🇺
 ```
--->
 
 ---
+
+-->
+
 
 <!--
 ### 📌 Projects
