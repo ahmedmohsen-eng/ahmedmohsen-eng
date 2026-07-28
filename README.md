@@ -117,6 +117,10 @@ Phase 4 (36mo+)    â†’ Google / Microsoft Cairo  or  European French Masters ðŸ‡
 
 *"The mathematician's patterns, like the painter's or the poet's, must be beautiful."*
 
+<!--
+
 ![Profile Views](https://komarev.com/ghpvc/?username=ahmedmohsen-eng&color=58A6FF&style=flat-square&label=Profile+Views)
+
+-->
 
 </div>
