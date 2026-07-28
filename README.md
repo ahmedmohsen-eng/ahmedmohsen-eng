@@ -55,6 +55,7 @@ class Ahmed {
 
 ---
 
+<!--
 ### 📊 GitHub Stats
 
 <div align="center">
@@ -62,9 +63,11 @@ class Ahmed {
 [![GitHub Streak](https://streak-stats.demolab.com?user=ahmedmohsen-eng&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
 
 </div>
+-->
 
 ---
 
+<!--
 ### ⚔️ Codeforces — Live Stats
 
 <div align="center">
@@ -74,6 +77,7 @@ class Ahmed {
 </div>
 
 > Rating, rank, and problems solved update automatically whenever I compete. No manual changes needed.
+-->
 
 ---
 
