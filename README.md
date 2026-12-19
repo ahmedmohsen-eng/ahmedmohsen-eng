@@ -16,7 +16,6 @@
 class Ahmed {
     string university  = "Université Française d'Égypte (UFE)";
     string track       = "AI & Data Science Engineering";
-    string scholarship = "Schneider Electric Excellence Scholar";
 
     vector<string> competing_in = {"Codeforces", "ICPC"};
     vector<string> interested_in = {
@@ -28,13 +27,13 @@ class Ahmed {
 };
 ```
 
+<!-- string scholarship = "Schneider Electric Excellence Scholar"; -->
 <!-- float  gpa         = 3.83f; // out of 4.00 -->
 
 - 🏆 **ICPC** member @ UFE — training toward regional level
 - 📈 **200+ problems** solved on Codeforces (handle: `hackgg106`)
-- 🎯 Target: Jane Street / Citadel / Two Sigma — the math-heavy path
 - 🌍 French engineering master's pipeline → European opportunities
-
+<!-- - 🎯 Target: Jane Street / Citadel / Two Sigma — the math-heavy path -->
 ---
 
 ### 🛠️ Tech Stack
