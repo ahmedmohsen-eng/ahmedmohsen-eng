@@ -49,7 +49,7 @@ class Ahmed {
 <!-- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) -->
 <!-- ![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white) -->
 
-![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white)
+<!-- ![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white) -->
 
 <!-- ![Linux](https://img.shields.io/badge/Linux-Ubuntu_WSL-FCC624?style=for-the-badge&logo=linux&logoColor=black) -->
 
