@@ -31,7 +31,7 @@ class Ahmed {
 <!-- float  gpa         = 3.83f; // out of 4.00 -->
 
 - 🏆 **ICPC** member @ UFE — training toward regional level
-- 📈 **200+ problems** solved on Codeforces (handle: `hackgg106`)
+- 📈 **1000+ problems** solved on Codeforces (handle: `hackgg106`)
 - 🌍 French engineering master's pipeline → European opportunities
 <!-- - 🎯 Target: Jane Street / Citadel / Two Sigma — the math-heavy path -->
 ---
