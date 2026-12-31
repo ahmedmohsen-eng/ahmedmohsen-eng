@@ -32,7 +32,7 @@ class Ahmed {
 
 - 🏆 **ICPC** member @ UFE — training toward regional level
 - 📈 **1000+ problems** solved on Codeforces (handle: `hackgg106`)
-- 🌍 French engineering master's pipeline → European opportunities
+<!--- 🌍 French engineering master's pipeline → European opportunities -->
 <!-- - 🎯 Target: Jane Street / Citadel / Two Sigma — the math-heavy path -->
 ---
 
